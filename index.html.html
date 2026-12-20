@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mechanical Engineering student portfolio showcasing engineering projects, CAD learning, automation and achievements.">
+<title>Shivansh Singh Chauhan | Mechanical Engineering Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2d;--panel2:#172238;--text:#eef3ff;--muted:#aab6cc;--accent:#64e6c2;--accent2:#7da7ff;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(circle at 85% 5%,#1b3150 0,transparent 28%),var(--bg);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--accent)}.navlinks{display:flex;gap:23px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:var(--accent)}
+.menu{display:none;background:none;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:8px 11px}
+.hero{padding:105px 0 82px;display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:55px}.eyebrow{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.78rem}.hero h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.06;margin:17px 0}.hero h1 span{color:var(--accent)}.hero p{color:var(--muted);font-size:1.08rem;max-width:650px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:29px}.btn{display:inline-block;padding:12px 19px;border-radius:10px;font-weight:700;border:1px solid var(--line)}.primary{background:var(--accent);color:#07131a;border-color:var(--accent)}.secondary:hover{border-color:var(--accent);color:var(--accent)}
+.hero-card{background:linear-gradient(145deg,#1b2b43,#111a2c);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 25px 70px #0005}.orbit{height:210px;border-radius:20px;background:radial-gradient(circle at center,#24445a 0 19%,transparent 20%),linear-gradient(135deg,#15243a,#0e1728);display:grid;place-items:center;position:relative;overflow:hidden}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #64e6c255;border-radius:50%;width:155px;height:155px;transform:rotateX(65deg)}.orbit:after{width:220px;height:220px;transform:rotateY(65deg)}.gear{font-size:5rem;color:var(--accent);z-index:1}.hero-card h3{margin:20px 0 5px}.hero-card p{font-size:.9rem;margin:0}
+section{padding:65px 0}.section-head{margin-bottom:28px}.section-head small{color:var(--accent);text-transform:uppercase;letter-spacing:2px;font-weight:700}.section-head h2{font-size:2rem;margin:5px 0}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:23px}.card h3{margin:9px 0}.card p{color:var(--muted);margin:0;font-size:.94rem}.icon{font-size:1.55rem;color:var(--accent)}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.tag{font-size:.78rem;color:#c9d5e9;background:#1c2b43;border:1px solid var(--line);padding:5px 10px;border-radius:20px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}.about p{color:var(--muted)}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:17px}.fact strong{display:block;color:var(--accent);font-size:1.2rem}.fact span{font-size:.86rem;color:var(--muted)}
+.project{min-height:225px;display:flex;flex-direction:column}.project .number{font-size:.78rem;color:var(--accent);letter-spacing:1px}.project p{flex:1}.project a{color:var(--accent);font-weight:700;font-size:.9rem;margin-top:17px}
+.timeline{border-left:1px solid #36516c;margin-left:8px;padding-left:25px;display:grid;gap:18px}.timeline-item{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}.timeline-item:before{content:"";position:absolute;left:-32px;top:23px;width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px #64e6c21c}.timeline-item p{color:var(--muted);margin:4px 0 0}
+.contact{background:linear-gradient(135deg,#14243a,#10192b);border:1px solid var(--line);border-radius:22px;padding:35px;display:flex;justify-content:space-between;align-items:center;gap:20px}.contact p{color:var(--muted);margin-bottom:0}.contact-links{display:flex;flex-wrap:wrap;gap:10px}
+footer{padding:25px 0;color:var(--muted);border-top:1px solid var(--line);font-size:.85rem}.footer-inner{display:flex;justify-content:space-between;gap:15px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:70px}.hero-card{max-width:440px}.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.navlinks{display:none;position:absolute;top:71px;left:0;right:0;background:#10192b;padding:20px 5%;flex-direction:column}.navlinks.open{display:flex}.menu{display:block}.contact{align-items:flex-start;flex-direction:column}}
+@media(max-width:500px){.grid{grid-template-columns:1fr}.hero{gap:30px}.facts{grid-template-columns:1fr 1fr}.contact{padding:24px}.footer-inner{flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">SHIVANSH<span>.</span></a>
+<div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></div>
+<button class="menu" id="menu" aria-label="Toggle navigation">☰</button>
+</nav></div></header>
+<main>
+<div class="wrap hero" id="home">
+<div>
+<div class="eyebrow">Mechanical Engineering Student · AKGEC</div>
+<h1>Designing ideas.<br><span>Building solutions.</span></h1>
+<p>Hi, I'm <strong>Shivansh Singh Chauhan</strong> — a curious engineering student interested in mechanical design, CAD, mechatronics and industrial automation. I enjoy learning by building, experimenting and solving practical problems.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn secondary" href="#contact">Let's connect</a></div>
+</div>
+<div class="hero-card"><div class="orbit"><div class="gear">⚙</div></div><h3>Engineer in progress</h3><p>Learning, prototyping and improving one project at a time.</p></div>
+</div>
+<section id="about"><div class="wrap">
+<div class="section-head"><small>Get to know me</small><h2>About me</h2></div>
+<div class="about"><div><p>I am a B.Tech Mechanical Engineering student at Ajay Kumar Garg Engineering College (AKGEC), currently developing my capabilities in mechanical design and practical engineering. My interests include CAD modelling, CNC automation, mechatronics and technology-driven solutions.</p><p>I value teamwork, clear communication and continuous learning. I am keen to gain hands-on industrial exposure and contribute to meaningful engineering work through internships and collaborative projects.</p></div>
+<div class="facts"><div class="fact"><strong>CAD</strong><span>Design & modelling learner</span></div><div class="fact"><strong>2+</strong><span>Mechatronics mini-projects</span></div><div class="fact"><strong>Teamwork</strong><span>Leadership & collaboration</span></div><div class="fact"><strong>Open</strong><span>Internship opportunities</span></div></div></div>
+</div></section>
+<section id="skills"><div class="wrap">
+<div class="section-head"><small>What I work with</small><h2>Skills & interests</h2><p>A growing toolkit built through coursework, practice and project work.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">⚙</div><h3>Mechanical Engineering</h3><p>Core mechanical concepts, manufacturing processes and engineering problem-solving.</p><div class="tags"><span class="tag">Manufacturing</span><span class="tag">Machine Design</span></div></div>
+<div class="card"><div class="icon">▦</div><h3>CAD & Design</h3><p>Developing practical design and modelling skills for engineering applications.</p><div class="tags"><span class="tag">AutoCAD</span><span class="tag">SolidWorks</span></div></div>
+<div class="card"><div class="icon">⌘</div><h3>Automation & Mechatronics</h3><p>Exposure to CNC automation and project-based mechatronics learning.</p><div class="tags"><span class="tag">CNC Automation</span><span class="tag">Mechatronics</span></div></div>
+<div class="card"><div class="icon">◎</div><h3>Communication</h3><p>Comfortable communicating ideas in English and working with diverse teams.</p><div class="tags"><span class="tag">Presentation</span><span class="tag">Teamwork</span></div></div>
+<div class="card"><div class="icon">✦</div><h3>Innovation</h3><p>Interested in identifying real-world problems and developing feasible prototypes.</p><div class="tags"><span class="tag">Ideation</span><span class="tag">Prototyping</span></div></div>
+<div class="card"><div class="icon">↗</div><h3>Growth mindset</h3><p>Actively learning new tools, strengthening fundamentals and seeking hands-on exposure.</p><div class="tags"><span class="tag">Self-learning</span><span class="tag">Adaptability</span></div></div>
+</div>
+</div></section>
+<section id="projects"><div class="wrap">
+<div class="section-head"><small>Learning by doing</small><h2>Selected projects</h2><p>Add photographs, diagrams and measurable outcomes to each project as you update this section.</p></div>
+<div class="grid">
+<div class="card project"><span class="number">PROJECT 01</span><h3>Mechatronics Mini-Project</h3><p>A hands-on mini-project exploring the integration of mechanical elements with electronic control. Add your project's exact objective, components and results here.</p><div class="tags"><span class="tag">Mechatronics</span><span class="tag">Prototype</span></div></div>
+<div class="card project"><span class="number">PROJECT 02</span><h3>CNC Automation Exposure</h3><p>Learning about CNC automation and its role in improving precision, repeatability and productivity in manufacturing.</p><div class="tags"><span class="tag">CNC</span><span class="tag">Manufacturing</span></div></div>
+<div class="card project"><span class="number">PROJECT 03</span><h3>Engineering Design Work</h3><p>CAD and mechanical design practice. Add screenshots of your SolidWorks or AutoCAD models, drawings and design iterations.</p><div class="tags"><span class="tag">CAD</span><span class="tag">Design</span></div></div>
+</div>
+</div></section>
+<section id="achievements"><div class="wrap">
+<div class="section-head"><small>Beyond the classroom</small><h2>Achievements & participation</h2><p>Experiences that have strengthened my teamwork, communication and innovation mindset.</p></div>
+<div class="timeline">
+<div class="timeline-item"><strong>Skill India Hackathon</strong><p>Participation and exposure to innovation-focused problem solving.</p></div>
+<div class="timeline-item"><strong>MSME Innovation Activities</strong><p>Exploring practical ideas and solutions for real-world challenges.</p></div>
+<div class="timeline-item"><strong>CII Majestic</strong><p>Exposure to professional interaction, presentations and industry perspectives.</p></div>
+<div class="timeline-item"><strong>ISTE Activities</strong><p>Participation in technical and professional development activities.</p></div>
+</div>
+</div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow">Have an opportunity?</div><h2 style="margin:7px 0">Let's connect.</h2><p>I'm interested in learning, collaborating and exploring suitable internship opportunities.</p></div><div class="contact-links"><a class="btn primary" href="mailto:shivansh.s0106@gmail.com">Email me ↗</a><a class="btn secondary" href="https://www.linkedin.com/in/shivanshschauhan/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div></div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>© <span id="year"></span> Shivansh Singh Chauhan</span><span>Built with curiosity and a passion for engineering.</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menu=document.getElementById('menu'), links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+</script>
+</body>
+</html>
